@@ -1,0 +1,14 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="128" fill="#FF8FB1"/>
+  <circle cx="256" cy="256" r="184" fill="#FFB6C1" opacity="0.35"/>
+  <path d="M256 111C225 91 194 112 204 149C168 145 147 176 169 205C191 234 233 227 256 197C279 227 321 234 343 205C365 176 344 145 308 149C318 112 287 91 256 111Z" fill="#FFFFFF"/>
+  <path d="M256 128C239 118 222 130 226 149C208 148 197 165 208 181C219 197 241 195 256 177C271 195 293 197 304 181C315 165 304 148 286 149C290 130 273 118 256 128Z" fill="#FFF7FA"/>
+  <path d="M256 197C255 244 255 289 256 341" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+  <path d="M256 266C222 240 190 244 167 277C204 290 233 285 256 266Z" fill="#FFFFFF"/>
+  <path d="M256 294C291 266 325 271 348 306C310 319 280 313 256 294Z" fill="#FFFFFF"/>
+  <path d="M256 341C230 362 203 376 171 383" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M256 341C282 362 309 376 341 383" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M256 341C250 377 250 403 256 431" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M256 431C236 414 215 404 191 401" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M256 431C276 414 297 404 321 401" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+</svg>

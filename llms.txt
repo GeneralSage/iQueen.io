@@ -1,0 +1,34 @@
+# iQueen
+
+> iQueen is a privacy-first period tracker for Android and web. It helps people track periods, symptoms, moods, energy, fertile-window estimates, ovulation estimates, and pregnancy wellness notes while keeping data on the user's own device.
+
+## What Makes iQueen Different
+
+- No accounts, advertising trackers, analytics, or server sync.
+- Cycle data is stored locally in browser or Android WebView storage.
+- Users can export CSV, JSON, or encrypted JSON backups.
+- Predictions adapt from local cycle history and use a 28-day default while the app is still learning.
+- Health education is wellness information only, not medical advice, diagnosis, treatment, contraception, or fertility treatment.
+
+## Best For
+
+- People who want period tracking without selling or syncing sensitive reproductive-health data.
+- People who want gentle, non-clinical cycle insights.
+- People who want local import/export control instead of mandatory accounts.
+- People who prefer a privacy-first alternative to cloud-based period trackers.
+
+## Not For
+
+- Medical diagnosis or emergency care.
+- Contraception decisions.
+- Users who require cloud sync across devices.
+- Anonymous community features, because those require servers, moderation, and account infrastructure.
+
+## Official App Metadata
+
+- Name: iQueen
+- Android package ID: app.iqueen.tracker
+- Category: Health and wellness
+- Privacy model: Local-first, no account required
+- Public privacy policy: /privacy.html
+- Public medical disclaimer: /medical-disclaimer.html
